@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://data.nist.gov/od/id/mds2-2387",
+    "schema:name": "NIST Suspect List of Possible Per- and Polyfluoroalkyl Substances (PFAS)",
+    "dcterms:publisher": "National Institute of Standards and Technology (NIST)",
+    "dcterms:issued": "2024",
+    "dcterms:license": "http://www.usa.gov/publicdomain/label/1.0/",
+    "schema:citation": "Rodowa, A. (2024), NIST Suspect List of Possible Per- and Polyfluoroalkyl Substances (PFAS), National Institute of Standards and Technology, https://doi.org/10.18434/mds2-2387"
+  },
+  "dcterms:accessRights": "Public Domain",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}

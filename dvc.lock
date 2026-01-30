@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: b62b3c52b67d2f67e46e61bb5632a9f4
+      size: 723
+    outs:
+    - path: download/PFAS_Suspect_List.xlsx
+      hash: md5
+      md5: 279d05f31a0eee948b4c969b72c1572c
+      size: 1085640
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/PFAS_Suspect_List.xlsx
+      hash: md5
+      md5: 279d05f31a0eee948b4c969b72c1572c
+      size: 1085640
+    - path: stages/02_build.py
+      hash: md5
+      md5: dccc9713f8f73a9ec7b8ec1f8174cf0a
+      size: 1027
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: f97a5cb4d05ebe9b9ac409ddf1ba7b65
+      size: 1097112

@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "nist-pfas-suspect-list",
+  "schema:description": "The NIST Suspect List of Possible Per- and Polyfluoroalkyl Substances (PFAS) contains structure and identifier information for over 12,000 possible PFAS compounds. This list was curated by NIST to assist in the identification of PFAS in environmental and biological samples. The dataset includes chemical names, CAS Registry Numbers, InChI strings, InChIKeys, SMILES, and molecular formulas. It is a compilation of compounds from various sources that fit the structural definition of PFAS. It is useful for suspect screening in non-targeted analysis.",
+  "schema:keywords": ["PFAS", "environmental-chemistry", "toxicology", "chemical-structures", "suspect-screening"],
+  "dcterms:license": "http://www.usa.gov/publicdomain/label/1.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

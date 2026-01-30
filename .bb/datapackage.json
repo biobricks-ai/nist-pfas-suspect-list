@@ -1,0 +1,79 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "SUSPECTID",
+          "titles": "Suspect ID",
+          "dc:description": "Unique identifier for the suspect PFAS compound in this list",
+          "datatype": "string"
+        },
+        {
+          "name": "CHEMICAL_NAME",
+          "titles": "Chemical Name",
+          "dc:description": "Common name or IUPAC name of the compound",
+          "datatype": "string"
+        },
+        {
+          "name": "INCHI",
+          "titles": "InChI",
+          "dc:description": "IUPAC International Chemical Identifier",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "SMILES",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "INCHIKEY",
+          "titles": "InChIKey",
+          "dc:description": "Hashed InChI Key",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "FIXEDINCHI",
+          "titles": "Fixed InChI",
+          "dc:description": "Curated/Fixed InChI string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "FORMULA",
+          "titles": "Formula",
+          "dc:description": "Molecular formula",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000033"
+        },
+        {
+          "name": "FIXEDMASS",
+          "titles": "Fixed Mass",
+          "dc:description": "Monoisotopic mass calculated from the fixed structure",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "NETCHARGE",
+          "titles": "Net Charge",
+          "dc:description": "Net charge of the molecule",
+          "datatype": "integer"
+        },
+        {
+          "name": "DOI",
+          "titles": "Source DOI",
+          "dc:description": "Digital Object Identifier for the source of the compound",
+          "datatype": "string"
+        }
+      ],
+      "primaryKey": "SUSPECTID",
+      "aboutUrl": "http://example.org/pfas/{SUSPECTID}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
